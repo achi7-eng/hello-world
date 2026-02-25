@@ -1,2 +1,3 @@
 # hello-world
 This is my first repository
+I have no idea of what am doing and this is the first time am using github, I woud like to put my time and effort into learning more and becoming better with this...
